@@ -1,5 +1,11 @@
 # Travaux pratiques Spark MLlib
 
+<p align="center">
+  <a href="TP1-prise-en-main/IED-M2-AlgoBigData-TP-1-Maxime%20BRONNY-19009314.pdf"><img src="TP1-prise-en-main/Page_de_presentation_TP1.png" alt="Page de présentation du rapport du TP 1" width="31%"></a>
+  <a href="TP2-apprentissage-supervise/IED-M2-AlgoBigData-TP-2-Maxime%20BRONNY-19009314.pdf"><img src="TP2-apprentissage-supervise/Page_de_presentation_TP2.png" alt="Page de présentation du rapport du TP 2" width="31%"></a>
+  <a href="TP3-clustering/IED-M2-AlgoBigData-TP-3-Maxime%20BRONNY-19009314.pdf"><img src="TP3-clustering/Page_de_presentation_TP3.png" alt="Page de présentation du rapport du TP 3" width="31%"></a>
+</p>
+
 Trois TP du cours « Algorithmes distribués pour le Big Data » (Master 2 Big Data, Université Paris 8).
 Maxime BRONNY, n° 19009314.
 
@@ -114,14 +120,17 @@ IED-M2-AlgoBigData-TP-Spark-MLlib/
 ├── TP1-prise-en-main/
 │   ├── TP1_Spark_MLlib.ipynb
 │   ├── IED-M2-AlgoBigData-TP-1-Maxime BRONNY-19009314.pdf
+│   ├── Page_de_presentation_TP1.png
 │   ├── data/           titanic.csv, diamonds.csv
 │   └── figures/        graphique produit par le notebook
 ├── TP2-apprentissage-supervise/
 │   ├── TP2_Apprentissage_supervise.ipynb
-│   └── IED-M2-AlgoBigData-TP-2-Maxime BRONNY-19009314.pdf
+│   ├── IED-M2-AlgoBigData-TP-2-Maxime BRONNY-19009314.pdf
+│   └── Page_de_presentation_TP2.png
 └── TP3-clustering/
     ├── TP3_Clustering_patients.ipynb
     ├── IED-M2-AlgoBigData-TP-3-Maxime BRONNY-19009314.pdf
+    ├── Page_de_presentation_TP3.png
     ├── data/           insurance.csv
     └── figures/        graphiques produits par le notebook
 ```
