@@ -1,0 +1,16 @@
+# Environnements Python
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Données téléchargées par le notebook du TP 2
+TP2-apprentissage-supervise/data/
+
+# Pipeline enregistré par le notebook du TP 2
+TP2-apprentissage-supervise/modeles/
+
+# Fichiers temporaires de Spark
+spark-warehouse/
+metastore_db/
+derby.log
