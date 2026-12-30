@@ -15,7 +15,7 @@ Chaque TP a son dossier, avec le notebook enregistré avec ses sorties et le rap
 |---|---|---|---|---|
 | 1 | Prise en main : pipeline, arbre de décision, validation croisée, régression | Titanic, diamonds | [TP1_Spark_MLlib.ipynb](TP1-prise-en-main/TP1_Spark_MLlib.ipynb) | [PDF, 15 pages](TP1-prise-en-main/IED-M2-AlgoBigData-TP-1-Maxime%20BRONNY-19009314.pdf) |
 | 2 | Apprentissage supervisé : classes déséquilibrées, régularisation, régression, texte | Adult, California Housing, SMS Spam Collection | [TP2_Apprentissage_supervise.ipynb](TP2-apprentissage-supervise/TP2_Apprentissage_supervise.ipynb) | [PDF, 25 pages](TP2-apprentissage-supervise/IED-M2-AlgoBigData-TP-2-Maxime%20BRONNY-19009314.pdf) |
-| 3 | Clustering de profils de patients : ACP, k-means, bisecting k-means, mélange gaussien | Insurance | [TP3_Clustering_patients.ipynb](TP3-clustering/TP3_Clustering_patients.ipynb) | [PDF, 20 pages](TP3-clustering/IED-M2-AlgoBigData-TP-3-Maxime%20BRONNY-19009314.pdf) |
+| 3 | Clustering de profils de patients : ACP, k-means, bisecting k-means, mélange gaussien | Insurance | [IED-M2-AlgoBigData-TP-3-Notebook-Maxime BRONNY-19009314.ipynb](TP3-clustering/IED-M2-AlgoBigData-TP-3-Notebook-Maxime%20BRONNY-19009314.ipynb) | [PDF, 20 pages](TP3-clustering/IED-M2-AlgoBigData-TP-3-Maxime%20BRONNY-19009314.pdf) |
 
 ## TP 1 : prise en main de Spark MLlib
 
@@ -128,7 +128,7 @@ IED-M2-AlgoBigData-TP-Spark-MLlib/
 │   ├── IED-M2-AlgoBigData-TP-2-Maxime BRONNY-19009314.pdf
 │   └── Page_de_presentation_TP2.png
 └── TP3-clustering/
-    ├── TP3_Clustering_patients.ipynb
+    ├── IED-M2-AlgoBigData-TP-3-Notebook-Maxime BRONNY-19009314.ipynb
     ├── IED-M2-AlgoBigData-TP-3-Maxime BRONNY-19009314.pdf
     ├── Page_de_presentation_TP3.png
     ├── data/           insurance.csv
